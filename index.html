@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en" data-wide>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nova Mangwon · Private House Guest Guide</title>
+  <meta name="description" content="Nova Mangwon: licensed 3-bedroom private house near Hongdae &amp; Mangwon Market, Seoul. Up to 8 guests, 4 queen beds, 2 baths. 5 min from Mapo-gu Office Station, 45 min from Incheon Airport via Bus 6011. Rated 5.0 (26 reviews)." />
+  <meta property="og:title" content="Nova Mangwon · Guest Guide (EN / 日本語 / 한국어)" />
+  <meta property="og:description" content="Nova Mangwon: 5.0-rated licensed whole house in Mangwon-dong near Hongdae. Up to 8 guests, self check-in, washer &amp; dryer, airport bus 6011." />
+  <meta property="og:url" content="https://ehdiwl1004-gif.github.io/nova-mangwon/" />
+  <meta property="og:image" content="https://ehdiwl1004-gif.github.io/nova-mangwon/cover.jpg" />
+  <link rel="canonical" href="https://ehdiwl1004-gif.github.io/nova-mangwon/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VacationRental",
+    "name": "Nova Mangwon",
+    "alternateName": ["노바 망원", "ノヴァ望遠", "[홍대 인접] 대가족·단체 완벽 수용! 넓고 쾌적한 안심 합법 독채"],
+    "description": "Licensed 3-bedroom, 2-bathroom private house in Mangwon-dong, Mapo-gu, Seoul. Sleeps up to 8 guests with 4 queen beds. 5 minutes walk to Mapo-gu Office Station and Mangwon Market, 45 minutes from Incheon Airport via Bus 6011.",
+    "url": "https://www.airbnb.co.kr/rooms/1639754178315443358",
+    "identifier": "Seoul Mapo-gu Permit 2026-000125",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mapo-gu",
+      "addressRegion": "Seoul",
+      "addressCountry": "KR"
+    },
+    "containsPlace": {
+      "@type": "Accommodation",
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
+      "numberOfBedrooms": 3,
+      "numberOfBathroomsTotal": 2,
+      "bed": {
+        "@type": "BedDetails",
+        "typeOfBed": "Queen",
+        "numberOfBeds": 4
+      }
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Self check-in", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Luggage drop-off allowed", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Free in-unit washer and dryer", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Kitchen", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true }
+    ],
+    "knowsLanguage": ["en", "ja", "ko"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "bestRating": "5",
+      "reviewCount": "26"
+    },
+    "checkinTime": "15:00",
+    "petsAllowed": false
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-soft: #F2EEE6;
+      --ink: #1F1E1C;
+      --muted: #5F5A53;
+      --line: #E5DFD3;
+      --accent: #2D4A3E;
+      --accent-soft: #EAF1ED;
+      --warn-bg: #FCF4EE;
+      --warn-ink: #8A4024;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 14px rgba(31, 30, 28, 0.05);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161715;
+        --surface: #20221F;
+        --surface-soft: #2A2D28;
+        --ink: #F2EFEA;
+        --muted: #B2ADA3;
+        --line: #343731;
+        --accent: #8BB8A2;
+        --accent-soft: #223029;
+        --warn-bg: #31231C;
+        --warn-ink: #F1B293;
+        --shadow: 0 2px 16px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 16px calc(36px + env(safe-area-inset-bottom));
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      padding: 3px;
+      border: 1px solid var(--line);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .hero-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-body {
+      padding: 18px 18px 20px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pill-muted {
+      background: var(--surface-soft);
+      color: var(--muted);
+    }
+
+    h1 {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 24px;
+      line-height: 1.3;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .fact {
+      background: var(--surface-soft);
+      border-radius: var(--radius-sm);
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .fact span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .cta { color: #122019; }
+    }
+
+    .cta:active { transform: scale(0.99); opacity: 0.9; }
+
+    /* Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 4px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+      min-width: 0;
+    }
+
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      min-height: 44px;
+      border-radius: 10px;
+      cursor: pointer;
+      padding: 0 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      font-family: "Hahmlet", Georgia, serif;
+      font-size: 18px;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .row:first-child { padding-top: 0; }
+
+    .row-title {
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .row-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .row-val {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--accent);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 13.5px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .notice {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px;
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    .ratings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .rating-box {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .rating-box strong {
+      display: block;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .rating-box span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* Wide screen layout */
+    @media (min-width: 720px) {
+      .hero {
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+      }
+      .hero-media {
+        aspect-ratio: auto;
+        min-height: 100%;
+      }
+      .hero-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 26px;
+      }
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .two-col .card { margin-bottom: 0; }
+      .ratings-grid { grid-template-columns: repeat(6, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand" id="brandName">Nova Mangwon</div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="ja" type="button">日本語</button>
+        <button class="lang-btn" data-lang="ko" type="button">한국어</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-media">
+        <img src="cover.jpg" alt="Nova Mangwon private house interior" />
+      </div>
+      <div class="hero-body">
+        <div class="badge-row">
+          <span class="pill" id="badgeRating">★ 5.0 (26 reviews)</span>
+          <span class="pill pill-muted" id="badgeFav">Guest Favorite</span>
+          <span class="pill pill-muted" id="badgeHost">Superhost</span>
+        </div>
+        <h1 id="heroTitle">Nova Mangwon — Licensed Private House Near Hongdae</h1>
+        <p class="subtitle" id="heroSub">Spacious 3-bedroom, 2-bath home designed for groups of 4–8. 5 minutes on foot from Mapo-gu Office Station and Mangwon Market.</p>
+
+        <div class="facts">
+          <div class="fact"><strong id="factGuestsNum">8</strong><span id="factGuestsLbl">Guests max</span></div>
+          <div class="fact"><strong>3</strong><span id="factRoomsLbl">Bedrooms</span></div>
+          <div class="fact"><strong>4</strong><span id="factBedsLbl">Queen beds</span></div>
+          <div class="fact"><strong>2</strong><span id="factBathsLbl">Bathrooms</span></div>
+        </div>
+
+        <a class="cta" id="ctaBook" href="https://www.airbnb.co.kr/rooms/1639754178315443358" target="_blank" rel="noopener">Check dates &amp; book on Airbnb</a>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="stay" id="tabStay" type="button">Stay</button>
+      <button class="tab-btn" data-tab="access" id="tabAccess" type="button">Access</button>
+      <button class="tab-btn" data-tab="guide" id="tabGuide" type="button">Guide</button>
+      <button class="tab-btn" data-tab="rules" id="tabRules" type="button">Rules</button>
+    </nav>
+
+    <main>
+      <!-- STAY -->
+      <section class="panel active" id="panel-stay">
+        <div class="two-col" style="margin-bottom:12px;">
+          <div class="card">
+            <h2 id="roomsHeading">Sleeping Arrangement</h2>
+            <div class="row">
+              <div><div class="row-title" id="b1t">Bedroom 1</div><div class="row-sub" id="b1s">2 Queen beds</div></div>
+              <div class="row-val" id="b1v">4 guests</div>
+            </div>
+            <div class="row">
+              <div><div class="row-title" id="b2t">Bedroom 2</div><div class="row-sub" id="b2s">1 Queen bed</div></div>
+              <div class="row-val" id="b2v">2 guests</div>
+            </div>
+            <div class="row">
+              <div><div class="row-title" id="b3t">Bedroom 3</div><div class="row-sub" id="b3s">1 Queen bed</div></div>
+              <div class="row-val" id="b3v">2 guests</div>
+            </div>
+            <div class="row">
+              <div><div class="row-title" id="lvt">Living room</div><div class="row-sub" id="lvs">1 Sofa</div></div>
+              <div class="row-val" id="lvv">Shared</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 id="hostHeading">Your Host</h2>
+            <div class="row">
+              <div><div class="row-title">Kailey</div><div class="row-sub" id="hostRole">Superhost · 3 years hosting</div></div>
+              <div class="row-val" id="hostResp">100% reply</div>
+            </div>
+            <div class="row">
+              <div><div class="row-title" id="hostLangT">Languages</div><div class="row-sub" id="hostLangS">English, Japanese, Korean</div></div>
+              <div class="row-val" id="hostTime">&lt; 1 hr</div>
+            </div>
+            <div class="row">
+              <div><div class="row-title" id="permitT">Official Permit</div><div class="row-sub" id="permitS">Mapo-gu, Seoul (Foreign Tourist Home)</div></div>
+              <div class="row-val">2026-000125</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 id="amenHeading">Amenities</h2>
+          <div class="chips" id="amenChips"></div>
+        </div>
+
+        <div class="card">
+          <h2 id="rateHeading">Guest Ratings (26 reviews)</h2>
+          <div class="ratings-grid" id="ratingsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ACCESS -->
+      <section class="panel" id="panel-access">
+        <div class="card">
+          <h2 id="airportHeading">From Incheon Airport &amp; Hongdae</h2>
+          <div class="row">
+            <div><div class="row-title" id="a1t">Airport Bus 6011</div><div class="row-sub" id="a1s">Direct from Incheon Airport (ICN)</div></div>
+            <div class="row-val" id="a1v">~45 min</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="a2t">Night Bus N72</div><div class="row-sub" id="a2s">From Hongik Univ. Station (Hongdae)</div></div>
+            <div class="row-val" id="a2v">~10 min</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 id="subHeading">Subway &amp; On Foot</h2>
+          <div class="row">
+            <div><div class="row-title" id="s1t">Mapo-gu Office Station</div><div class="row-sub" id="s1s">Line 6 · 600 m</div></div>
+            <div class="row-val" id="s1v">5 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="s2t">Mangwon Station</div><div class="row-sub" id="s2s">Line 6 · 500 m</div></div>
+            <div class="row-val" id="s2v">~6 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="s3t">Convenience Store</div><div class="row-sub" id="s3s">Right around the corner</div></div>
+            <div class="row-val" id="s3v">1 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="s4t">Coin Laundry</div><div class="row-sub" id="s4s">Backup option nearby</div></div>
+            <div class="row-val" id="s4v">4 min walk</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUIDE -->
+      <section class="panel" id="panel-guide">
+        <div class="card">
+          <h2 id="guideHeading">Walkable Mangwon Highlights</h2>
+          <div class="row">
+            <div><div class="row-title" id="g1t">Mangwon Market</div><div class="row-sub" id="g1s">Local street food, fried chicken, fruit &amp; side dishes</div></div>
+            <div class="row-val" id="g1v">5 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="g2t">Mangwon World Cup Market</div><div class="row-sub" id="g2s">Traditional market right next to Mangwon Market</div></div>
+            <div class="row-val" id="g2v">7 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="g3t">Mangnidan-gil</div><div class="row-sub" id="g3s">Indie cafes, dessert shops &amp; local dining streets</div></div>
+            <div class="row-val" id="g3v">12 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="g4t">Mangwon Hangang Park</div><div class="row-sub" id="g4s">Han River sunset picnic, bike paths &amp; convenience ramyeon</div></div>
+            <div class="row-val" id="g4v">15 min walk</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="g5t">Seoul Battleship Park</div><div class="row-sub" id="g5s">Waterfront park · 1.0 km</div></div>
+            <div class="row-val" id="g5v">~15 min walk</div>
+          </div>
+        </div>
+        <div class="card">
+          <h2 id="tipsHeading">Local Tips</h2>
+          <p id="tipsBody" style="margin:0;color:var(--muted);font-size:14.5px;">Grab snacks at Mangwon Market before sunset and walk straight down to Mangwon Hangang Park. Type-C and Lightning (8-pin) chargers (2 each) are already prepared inside the house, along with wine glasses and basic seasonings.</p>
+        </div>
+      </section>
+
+      <!-- RULES -->
+      <section class="panel" id="panel-rules">
+        <div class="card">
+          <h2 id="rulesHeading">House Rules &amp; Fees</h2>
+          <div class="row">
+            <div><div class="row-title" id="r1t">Occupancy</div><div class="row-sub" id="r1s">Base 5 guests · Max 8 (counted by anyone entering)</div></div>
+            <div class="row-val" id="r1v">+$20 / guest</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="r2t">Quiet Hours</div><div class="row-sub" id="r2s">Please keep noise low for neighbors</div></div>
+            <div class="row-val" id="r2v">After 22:00</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="r3t">Strong-Smell Cooking</div><div class="row-sub" id="r3s">Meat, fish &amp; heavy odors are restricted</div></div>
+            <div class="row-val" id="r3v">Light only</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="r4t">Pets</div><div class="row-sub" id="r4s">No pets allowed</div></div>
+            <div class="row-val" id="r4v">Not allowed</div>
+          </div>
+          <div class="row">
+            <div><div class="row-title" id="r5t">Security Camera</div><div class="row-sub" id="r5s">Exterior entrance only, for guest safety</div></div>
+            <div class="row-val" id="r5v">Outside only</div>
+          </div>
+          <div class="notice" id="smokeNotice">Strictly no smoking indoors (including e-cigarettes). Violation incurs a $300 cleaning &amp; deodorizing fee and may result in immediate checkout.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footerNote">
+      Nova Mangwon · Seoul Mapo-gu Permit #2026-000125 · Reservations handled on Airbnb
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {
+      en: {
+        brandName: "Nova Mangwon",
+        badgeRating: "★ 5.0 (26 reviews)",
+        badgeFav: "Guest Favorite",
+        badgeHost: "Superhost",
+        heroTitle: "Nova Mangwon — Licensed Private House Near Hongdae",
+        heroSub: "Spacious 3-bedroom, 2-bath home designed for groups of 4–8. 5 minutes on foot from Mapo-gu Office Station and Mangwon Market.",
+        factGuestsLbl: "Guests max",
+        factRoomsLbl: "Bedrooms",
+        factBedsLbl: "Queen beds",
+        factBathsLbl: "Bathrooms",
+        ctaBook: "Check dates & book on Airbnb",
+        tabStay: "Stay",
+        tabAccess: "Access",
+        tabGuide: "Guide",
+        tabRules: "Rules",
+        roomsHeading: "Sleeping Arrangement",
+        b1t: "Bedroom 1", b1s: "2 Queen beds", b1v: "4 guests",
+        b2t: "Bedroom 2", b2s: "1 Queen bed", b2v: "2 guests",
+        b3t: "Bedroom 3", b3s: "1 Queen bed", b3v: "2 guests",
+        lvt: "Living room", lvs: "1 Sofa", lvv: "Shared",
+        hostHeading: "Your Host",
+        hostRole: "Superhost · 3 years hosting",
+        hostResp: "100% reply",
+        hostLangT: "Languages", hostLangS: "English, Japanese, Korean", hostTime: "< 1 hr",
+        permitT: "Official Permit", permitS: "Mapo-gu, Seoul (Foreign Tourist Home)",
+        amenHeading: "Amenities",
+        amenities: [
+          "Self check-in", "Luggage drop-off", "Free washer & dryer",
+          "Kitchen & microwave", "Wine glasses & basic spices",
+          "Wi-Fi", "Air conditioning", "Hair dryer",
+          "PHILIPS Bluetooth audio", "2× USB-C & 2× Lightning chargers"
+        ],
+        rateHeading: "Guest Ratings (26 reviews)",
+        ratings: [
+          ["5.0", "Cleanliness"], ["5.0", "Accuracy"], ["5.0", "Check-in"],
+          ["5.0", "Communication"], ["4.9", "Location"], ["5.0", "Value"]
+        ],
+        airportHeading: "From Incheon Airport & Hongdae",
+        a1t: "Airport Bus 6011", a1s: "Direct from Incheon Airport (ICN)", a1v: "~45 min",
+        a2t: "Night Bus N72", a2s: "From Hongik Univ. Station (Hongdae)", a2v: "~10 min",
+        subHeading: "Subway & On Foot",
+        s1t: "Mapo-gu Office Station", s1s: "Line 6 · 600 m", s1v: "5 min walk",
+        s2t: "Mangwon Station", s2s: "Line 6 · 500 m", s2v: "~6 min walk",
+        s3t: "Convenience Store", s3s: "Right around the corner", s3v: "1 min walk",
+        s4t: "Coin Laundry", s4s: "Backup option nearby", s4v: "4 min walk",
+        guideHeading: "Walkable Mangwon Highlights",
+        g1t: "Mangwon Market", g1s: "Local street food, fried chicken, fruit & side dishes", g1v: "5 min walk",
+        g2t: "Mangwon World Cup Market", g2s: "Traditional market next to Mangwon Market", g2v: "7 min walk",
+        g3t: "Mangnidan-gil", g3s: "Indie cafes, dessert shops & local dining streets", g3v: "12 min walk",
+        g4t: "Mangwon Hangang Park", g4s: "Han River sunset picnic, bike paths & ramyeon", g4v: "15 min walk",
+        g5t: "Seoul Battleship Park", g5s: "Waterfront park · 1.0 km", g5v: "~15 min walk",
+        tipsHeading: "Local Tips",
+        tipsBody: "Grab snacks at Mangwon Market before sunset and walk straight down to Mangwon Hangang Park. Type-C and Lightning (8-pin) chargers (2 each) are already prepared inside the house, along with wine glasses and basic seasonings.",
+        rulesHeading: "House Rules & Fees",
+        r1t: "Occupancy", r1s: "Base 5 guests · Max 8 (counted by anyone entering)", r1v: "+$20 / guest",
+        r2t: "Quiet Hours", r2s: "Please keep noise low for neighbors", r2v: "After 22:00",
+        r3t: "Strong-Smell Cooking", r3s: "Meat, fish & heavy odors are restricted", r3v: "Light only",
+        r4t: "Pets", r4s: "No pets allowed", r4v: "Not allowed",
+        r5t: "Security Camera", r5s: "Exterior entrance only, for guest safety", r5v: "Outside only",
+        smokeNotice: "Strictly no smoking indoors (including e-cigarettes). Violation incurs a $300 cleaning & deodorizing fee and may result in immediate checkout.",
+        footerNote: "Nova Mangwon · Seoul Mapo-gu Permit #2026-000125 · Reservations handled on Airbnb"
+      },
+      ja: {
+        brandName: "ノヴァ望遠 · Nova Mangwon",
+        badgeRating: "★ 5.0 (レビュー26件)",
+        badgeFav: "ゲスト人気",
+        badgeHost: "スーパーホスト",
+        heroTitle: "ノヴァ望遠 — 弘大すぐ・正規許可一棟貸し",
+        heroSub: "4〜8名様向けの広々3LDK・浴室2つ。麻浦区庁駅・望遠市場まで徒歩5分の好立地です。",
+        factGuestsLbl: "最大人数",
+        factRoomsLbl: "寝室",
+        factBedsLbl: "クイーンベッド",
+        factBathsLbl: "浴室",
+        ctaBook: "Airbnbで空室確認・予約する",
+        tabStay: "宿について",
+        tabAccess: "アクセス",
+        tabGuide: "周辺ガイド",
+        tabRules: "ハウスルール",
+        roomsHeading: "寝室・ベッド構成",
+        b1t: "寝室 1", b1s: "クイーンベッド 2台", b1v: "4名様",
+        b2t: "寝室 2", b2s: "クイーンベッド 1台", b2v: "2名様",
+        b3t: "寝室 3", b3s: "クイーンベッド 1台", b3v: "2名様",
+        lvt: "リビング", lvs: "ソファ 1台", lvv: "共用",
+        hostHeading: "ホスト情報",
+        hostRole: "スーパーホスト · 運営歴3年",
+        hostResp: "返信率100%",
+        hostLangT: "対応言語", hostLangS: "英語・日本語・韓国語", hostTime: "1時間以内",
+        permitT: "正規許認可", permitS: "ソウル市麻浦区 外国人観光都市民泊業",
+        amenHeading: "設備・アメニティ",
+        amenities: [
+          "セルフチェックイン", "荷物預かり可", "無料洗濯機・乾燥機",
+          "キッチン・電子レンジ", "ワイングラス・基本調味料",
+          "Wi-Fi", "エアコン", "ドライヤー",
+          "PHILIPS Bluetoothスピーカー", "USB-C / Lightning充電器 各2本"
+        ],
+        rateHeading: "ゲスト評価 (26件)",
+        ratings: [
+          ["5.0", "清潔さ"], ["5.0", "正確さ"], ["5.0", "チェックイン"],
+          ["5.0", "連絡対応"], ["4.9", "立地"], ["5.0", "コスパ"]
+        ],
+        airportHeading: "仁川空港・弘大からのアクセス",
+        a1t: "空港バス 6011番", a1s: "仁川空港(ICN)から直通", a1v: "約45分",
+        a2t: "深夜バス N72番", a2s: "弘大入口駅から", a2v: "約10分",
+        subHeading: "最寄り駅・徒歩圏",
+        s1t: "麻浦区庁駅", s1s: "6号線 · 600 m", s1v: "徒歩5分",
+        s2t: "望遠駅", s2s: "6号線 · 500 m", s2v: "徒歩約6分",
+        s3t: "コンビニ", s3s: "すぐ近く", s3v: "徒歩1分",
+        s4t: "コインランドリー", s4s: "予備用（宿内にも完備）", s4v: "徒歩4分",
+        guideHeading: "望遠洞おすすめスポット",
+        g1t: "望遠市場", g1s: "食べ歩き・チキン・果物・おかず", g1v: "徒歩5分",
+        g2t: "望遠ワールドカップ市場", g2s: "望遠市場に隣接した伝統市場", g2v: "徒歩7分",
+        g3t: "マンリダンギル", g3s: "おしゃれカフェ・スイーツ・飲食店", g3v: "徒歩12分",
+        g4t: "望遠漢江公園", g4s: "漢江サンセット・サイクリング・ラーメン", g4v: "徒歩15分",
+        g5t: "ソウル艦公園", g5s: "水辺の公園 · 1.0 km", g5v: "徒歩約15分",
+        tipsHeading: "ローカルTips",
+        tipsBody: "夕方前に望遠市場で食べ物を買って、そのまま望遠漢江公園でサンセットを見るのがおすすめです。USB-C・Lightning充電器が各2本、ワイングラスと基本調味料も用意されています。",
+        rulesHeading: "ハウスルール・追加料金",
+        r1t: "定員・追加料金", r1s: "基本5名 / 最大8名（出入り人数基準）", r1v: "+$20 / 人",
+        r2t: "クワイエットタイム", r2s: "近隣への配慮をお願いします", r2v: "22:00以降",
+        r3t: "匂いの強い調理", r3s: "肉・魚など強い匂いの調理は不可", r3v: "軽食のみ",
+        r4t: "ペット", r4s: "ペット同伴不可", r4v: "不可",
+        r5t: "防犯カメラ", r5s: "安全のため玄関外のみ設置", r5v: "屋外のみ",
+        smokeNotice: "室内完全禁煙（電子タバコ含む）。違反時は清掃・消臭費$300が請求され、即時退室となる場合があります。",
+        footerNote: "ノヴァ望遠 (Nova Mangwon) · 麻浦区許可番号 #2026-000125 · ご予約はAirbnbにて"
+      },
+      ko: {
+        brandName: "노바 망원 · Nova Mangwon",
+        badgeRating: "★ 5.0 (후기 26개)",
+        badgeFav: "게스트 선호",
+        badgeHost: "슈퍼호스트",
+        heroTitle: "노바 망원 — 홍대 인접 합법 프라이빗 독채",
+        heroSub: "4~8인 가족·단체에 맞춘 3룸 2욕실 독채입니다. 마포구청역과 망원시장에서 도보 5분 거리예요.",
+        factGuestsLbl: "최대 인원",
+        factRoomsLbl: "침실",
+        factBedsLbl: "퀸 침대",
+        factBathsLbl: "욕실",
+        ctaBook: "에어비앤비에서 일정 확인·예약",
+        tabStay: "숙소",
+        tabAccess: "교통",
+        tabGuide: "동네 가이드",
+        tabRules: "이용 규칙",
+        roomsHeading: "침대 구성",
+        b1t: "침실 1", b1s: "퀸사이즈 침대 2개", b1v: "4인",
+        b2t: "침실 2", b2s: "퀸사이즈 침대 1개", b2v: "2인",
+        b3t: "침실 3", b3s: "퀸사이즈 침대 1개", b3v: "2인",
+        lvt: "거실", lvs: "소파 1개", lvv: "공용",
+        hostHeading: "호스트 정보",
+        hostRole: "슈퍼호스트 · 호스팅 경력 3년",
+        hostResp: "응답률 100%",
+        hostLangT: "구사 언어", hostLangS: "영어, 일본어, 한국어", hostTime: "1시간 이내",
+        permitT: "허가 번호", permitS: "마포구 외국인관광도시민박업 (내국인 특례)",
+        amenHeading: "편의시설",
+        amenities: [
+          "셀프 체크인", "여행 가방 보관 가능", "세탁기·건조기 무료",
+          "주방·전자레인지", "와인잔·기본 조미료",
+          "와이파이", "에어컨", "헤어드라이기",
+          "PHILIPS 블루투스 음향", "C타입·8핀 충전기 각 2개"
+        ],
+        rateHeading: "게스트 평점 (26개 후기)",
+        ratings: [
+          ["5.0", "청결도"], ["5.0", "정확도"], ["5.0", "체크인"],
+          ["5.0", "의사소통"], ["4.9", "위치"], ["5.0", "만족도"]
+        ],
+        airportHeading: "인천공항 · 홍대 이동",
+        a1t: "공항버스 6011번", a1s: "인천공항 직통", a1v: "약 45분",
+        a2t: "심야버스 N72번", a2s: "홍대입구역 출발", a2v: "약 10분",
+        subHeading: "지하철 · 도보 거리",
+        s1t: "마포구청역", s1s: "6호선 · 600 m", s1v: "도보 5분",
+        s2t: "망원역", s2s: "6호선 · 500 m", s2v: "도보 약 6분",
+        s3t: "편의점", s3s: "숙소 바로 인근", s3v: "도보 1분",
+        s4t: "코인세탁소", s4s: "숙소 내 세탁·건조기 완비", s4v: "도보 4분",
+        guideHeading: "걸어서 즐기는 망원동",
+        g1t: "망원시장", g1s: "길거리 먹거리·닭강정·과일·반찬", g1v: "도보 5분",
+        g2t: "망원월드컵시장", g2s: "망원시장 옆 전통시장", g2v: "도보 7분",
+        g3t: "망리단길", g3s: "감성 카페·디저트·맛집 거리", g3v: "도보 12분",
+        g4t: "망원한강공원", g4s: "노을 피크닉·자전거·한강 라면", g4v: "도보 15분",
+        g5t: "서울함공원", g5s: "수변 공원 · 1.0 km", g5v: "도보 약 15분",
+        tipsHeading: "호스트 팁",
+        tipsBody: "해 질 무렵 망원시장에서 간식을 포장해 망원한강공원으로 내려가면 딱 좋아요. 실내에 C타입·8핀 충전기 각 2개와 와인잔, 기본 조미료가 준비되어 있습니다.",
+        rulesHeading: "이용 규칙 · 추가 요금",
+        r1t: "인원 기준", r1s: "기본 5인 / 최대 8인 (출입 인원 기준)", r1v: "6인부터 +$20",
+        r2t: "정숙 시간", r2s: "이웃을 위해 소음에 유의해 주세요", r2v: "밤 10시 이후",
+        r3t: "조리 제한", r3s: "고기·생선 등 냄새 강한 음식 제한", r3v: "간단 조리만",
+        r4t: "반려동물", r4s: "반려동물 동반 불가", r4v: "불가",
+        r5t: "CCTV", r5s: "안전을 위해 현관 외부에만 설치", r5v: "외부만",
+        smokeNotice: "실내 전 구역 절대 금연(전자담배 포함). 위반 시 $300 청소·탈취 비용 청구 및 즉시 퇴실 조치될 수 있습니다.",
+        footerNote: "노바 망원 (Nova Mangwon) · 마포구 허가번호 #2026-000125 · 예약은 에어비앤비에서 진행됩니다"
+      }
+    };
+
+    const TEXT_IDS = [
+      "brandName","badgeRating","badgeFav","badgeHost","heroTitle","heroSub",
+      "factGuestsLbl","factRoomsLbl","factBedsLbl","factBathsLbl","ctaBook",
+      "tabStay","tabAccess","tabGuide","tabRules","roomsHeading",
+      "b1t","b1s","b1v","b2t","b2s","b2v","b3t","b3s","b3v","lvt","lvs","lvv",
+      "hostHeading","hostRole","hostResp","hostLangT","hostLangS","hostTime",
+      "permitT","permitS","amenHeading","rateHeading","airportHeading",
+      "a1t","a1s","a1v","a2t","a2s","a2v","subHeading",
+      "s1t","s1s","s1v","s2t","s2s","s2v","s3t","s3s","s3v","s4t","s4s","s4v",
+      "guideHeading","g1t","g1s","g1v","g2t","g2s","g2v","g3t","g3s","g3v","g4t","g4s","g4v","g5t","g5s","g5v",
+      "tipsHeading","tipsBody","rulesHeading",
+      "r1t","r1s","r1v","r2t","r2s","r2v","r3t","r3s","r3v","r4t","r4s","r4v","r5t","r5s","r5v",
+      "smokeNotice","footerNote"
+    ];
+
+    function applyLang(lang) {
+      const d = DATA[lang] || DATA.en;
+      document.documentElement.lang = lang;
+      TEXT_IDS.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && d[id] !== undefined) el.textContent = d[id];
+      });
+
+      const amenWrap = document.getElementById("amenChips");
+      amenWrap.innerHTML = "";
+      d.amenities.forEach(item => {
+        const span = document.createElement("span");
+        span.className = "chip";
+        span.textContent = item;
+        amenWrap.appendChild(span);
+      });
+
+      const rateWrap = document.getElementById("ratingsGrid");
+      rateWrap.innerHTML = "";
+      d.ratings.forEach(([score, label]) => {
+        const box = document.createElement("div");
+        box.className = "rating-box";
+        const s = document.createElement("strong");
+        s.textContent = score;
+        const l = document.createElement("span");
+        l.textContent = label;
+        box.appendChild(s);
+        box.appendChild(l);
+        rateWrap.appendChild(box);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+      try { sessionStorage.setItem("mangwon_lang", lang); } catch (e) {}
+    }
+
+    function applyTab(tab) {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tab);
+      });
+      document.querySelectorAll(".panel").forEach(p => {
+        p.classList.toggle("active", p.id === "panel-" + tab);
+      });
+      try { sessionStorage.setItem("mangwon_tab", tab); } catch (e) {}
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+    });
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyTab(btn.dataset.tab));
+    });
+
+    let initLang = "en";
+    let initTab = "stay";
+    try {
+      initLang = sessionStorage.getItem("mangwon_lang") || "en";
+      initTab = sessionStorage.getItem("mangwon_tab") || "stay";
+    } catch (e) {}
+    applyLang(initLang);
+    applyTab(initTab);
+  </script>
+</body>
+</html>
