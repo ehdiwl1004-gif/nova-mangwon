@@ -1,3 +1,6 @@
+# Nova Mangwon — https://ehdiwl1004-gif.github.io/nova-mangwon/
+# Last updated: 2026-12-25
+
 User-agent: *
 Allow: /
 
