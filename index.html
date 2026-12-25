@@ -175,10 +175,15 @@
       font-weight: 700;
       letter-spacing: -0.01em;
       color: var(--ink);
+      white-space: nowrap;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .lang-switch {
       display: inline-flex;
+      flex: 0 0 auto;
       background: var(--surface-soft);
       border-radius: 999px;
       padding: 3px;
@@ -196,6 +201,7 @@
       padding: 0 12px;
       border-radius: 999px;
       cursor: pointer;
+      white-space: nowrap;
       transition: background 0.15s ease, color 0.15s ease;
     }
 
@@ -368,6 +374,13 @@
       background: var(--surface);
       color: var(--ink);
       box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    @media (max-width: 560px) {
+      .topbar { gap: 8px; }
+      .brand { font-size: 14.5px; }
+      .lang-btn { padding: 0 9px; font-size: 12.5px; min-height: 34px; }
+      .tab-btn { font-size: 12px; padding: 0 2px; }
     }
 
     .panel { display: none; }
